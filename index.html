@@ -6,12 +6,203 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Margosa Designs is an editorial concept website for a luxury wallcovering and interior surface studio, inspired by the provided Arte references."
+      content="Margosa Designs - Coming Soon"
     />
     <title>Margosa Designs</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        overflow: hidden;
+      }
+
+      .container {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        padding: 2rem;
+        max-width: 600px;
+      }
+
+      .logo-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      .logo {
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, #e94560 0%, #f39c12 100%);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 32px;
+        font-weight: bold;
+        color: white;
+        box-shadow: 0 10px 30px rgba(233, 69, 96, 0.3);
+        animation: float 3s ease-in-out infinite;
+      }
+
+      .title {
+        font-size: 3rem;
+        font-weight: 300;
+        letter-spacing: 4px;
+        color: #ffffff;
+        animation: fadeInDown 1s ease-out;
+      }
+
+      .subtitle {
+        font-size: 1.1rem;
+        color: #c9c9c9;
+        letter-spacing: 2px;
+        font-weight: 300;
+        animation: fadeInUp 1s ease-out 0.2s both;
+      }
+
+      .coming-soon-badge {
+        display: inline-block;
+        padding: 0.75rem 1.5rem;
+        background: rgba(233, 69, 96, 0.2);
+        border: 1px solid #e94560;
+        border-radius: 50px;
+        color: #e94560;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        animation: fadeInUp 1s ease-out 0.4s both;
+      }
+
+      .description {
+        font-size: 1rem;
+        color: #a9a9a9;
+        max-width: 450px;
+        line-height: 1.8;
+        animation: fadeInUp 1s ease-out 0.6s both;
+      }
+
+      .divider {
+        width: 80px;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, #e94560, transparent);
+        animation: fadeInUp 1s ease-out 0.8s both;
+      }
+
+      .message {
+        font-size: 0.95rem;
+        color: #707070;
+        font-style: italic;
+        animation: fadeInUp 1s ease-out 1s both;
+      }
+
+      .social-teaser {
+        font-size: 0.85rem;
+        color: #505050;
+        margin-top: 1rem;
+        animation: fadeInUp 1s ease-out 1.2s both;
+      }
+
+      .social-teaser a {
+        color: #e94560;
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      .social-teaser a:hover {
+        color: #f39c12;
+      }
+
+      /* Animations */
+      @keyframes float {
+        0%, 100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      @keyframes fadeInDown {
+        from {
+          opacity: 0;
+          transform: translateY(-20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .title {
+          font-size: 2rem;
+          letter-spacing: 2px;
+        }
+
+        .subtitle {
+          font-size: 0.95rem;
+          letter-spacing: 1px;
+        }
+
+        .logo {
+          width: 50px;
+          height: 50px;
+          font-size: 28px;
+        }
+
+        .description {
+          font-size: 0.9rem;
+        }
+      }
+    </style>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+    <div class="container">
+      <div class="logo-wrapper">
+        <div class="logo">M</div>
+        <div>
+          <div class="title">MARGOSA</div>
+        </div>
+      </div>
+      <div class="subtitle">DESIGNS</div>
+      <div class="coming-soon-badge">Coming Soon</div>
+      <div class="divider"></div>
+      <div class="description">
+        We're crafting something extraordinary. Margosa Designs will soon showcase exceptional wallcoverings and interior surfaces curated for the most discerning tastes.
+      </div>
+      <div class="message">
+        Be patient. Great design takes time.
+      </div>
+      <div class="social-teaser">
+        Have the right credentials? <a href="#contact">Get notified</a>
+      </div>
+    </div>
   </body>
 </html>
